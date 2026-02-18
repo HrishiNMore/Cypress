@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="true" time="22.135" tests="2" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-02-02T15:14:42" tests="0" file="cypress\e2e\completeAutomation.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="SauceDemo POM Test" timestamp="2026-02-02T15:14:42" tests="2" time="22.134" failures="0">
+    <testcase name="SauceDemo POM Test Login, add product to cart, verify cart" time="18.818" classname="Login, add product to cart, verify cart">
+    </testcase>
+    <testcase name="SauceDemo POM Test topdeals" time="0.989" classname="topdeals">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,11 @@
+{
+  "name": "Using fixtures to represent data",
+  "email": "hello@cypress.io",
+  "body": "Fixtures are a great way to mock data for responses to routes",
+  "url": "https://rahulshettyacademy.com/seleniumPractise/#/",
+  "hp1": "al",
+  "hp2": "Almonds",
+  "hp3": "Walnuts",
+  "hc1":"",
+  "hc2":""
+}
